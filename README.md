@@ -1,0 +1,1 @@
+# Monitoramento-Inteligente-de-Equipamentos-com-Detec-o-de-Anomalias
